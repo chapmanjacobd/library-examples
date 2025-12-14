@@ -1,3 +1,5 @@
+# library-examples
+
 ## cities.db
 ### places (5615 rows)
 | title         | state          | country   | u   |   latitude |   longitude |   size |   interesting_avg |   interesting_spread |   boring_avg |   boring_spread |   pop_avg |   pop_spread |   food_avg |   food_spread |   urban_avg |   urban_spread |   forest_avg |   forest_spread |   aqi_avg |   aqi_max |   coastline_avg |   slope_avg |   public_transport_avg |   public_transport_spread |   hotel_count | airport_code   |   wifi |   temp_1_avg |   temp_1_spread |   temp_2_avg |   temp_2_spread |   temp_3_avg |   temp_3_spread |   temp_4_avg |   temp_4_spread |   temp_5_avg |   temp_5_spread |   temp_6_avg |   temp_6_spread |   temp_7_avg |   temp_7_spread |   temp_8_avg |   temp_8_spread |   temp_9_avg |   temp_9_spread |   temp_10_avg |   temp_10_spread |   temp_11_avg |   temp_11_spread |   temp_12_avg |   temp_12_spread |   rain_1_avg |   rain_1_spread |   rain_2_avg |   rain_2_spread |   rain_3_avg |   rain_3_spread |   rain_4_avg |   rain_4_spread |   rain_5_avg |   rain_5_spread |   rain_6_avg |   rain_6_spread |   rain_7_avg |   rain_7_spread |   rain_8_avg |   rain_8_spread |   rain_9_avg |   rain_9_spread |   rain_10_avg |   rain_10_spread |   rain_11_avg |   rain_11_spread |   rain_12_avg |   rain_12_spread |
@@ -160,6 +162,3 @@
 |    3 | https://old.reddit.com/r/chemicalreactiongifs/top/?sort=top&t=month  | old.reddit.com | monthly     | reddit     |     1661121297 |    1661275834 |            1 |            0 |              3 |
 |    4 | https://old.reddit.com/r/Colombia/top/?sort=top&t=month              | old.reddit.com | monthly     | reddit     |     1661121297 |             0 |            0 |            0 |              4 |
 |    5 | https://old.reddit.com/r/confusing_perspective/top/?sort=top&t=month | old.reddit.com | monthly     | reddit     |     1661121297 |             0 |            0 |            0 |              5 |
-
-
-# library-examples
